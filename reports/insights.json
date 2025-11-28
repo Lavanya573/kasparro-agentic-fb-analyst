@@ -1,0 +1,72 @@
+{
+  "query": "Analyze ROAS drop",
+  "generated_at": "2025-11-28T08:47:38.943732Z",
+  "insights": [
+    {
+      "id": "H2",
+      "statement": "Carousel creatives lost 1.23 ROAS vs the previous period, indicating message exhaustion.",
+      "driver": "creative_underperformance",
+      "target": {
+        "type": "creative_type",
+        "value": "Carousel"
+      },
+      "supporting_metrics": {
+        "roas_recent": 5.05,
+        "roas_prior": 6.281,
+        "spend_recent": 24577.74
+      },
+      "assumptions": [
+        "Media budget distribution remained comparable."
+      ],
+      "evaluation": {
+        "hypothesis_id": "H2",
+        "tests": [
+          {
+            "metric": "roas_recent",
+            "value": 5.05
+          },
+          {
+            "metric": "roas_delta",
+            "value": 1.231
+          }
+        ],
+        "confidence": 0.9,
+        "verdict": "supported",
+        "notes": "Recent ROAS materially lower than prior."
+      }
+    },
+    {
+      "id": "H3",
+      "statement": "Spend concentrated in MEN_Signature_Soft where ROAS trails the portfolio by 5.08 points.",
+      "driver": "spend_shift",
+      "target": {
+        "type": "campaign_name",
+        "value": "MEN_Signature_Soft"
+      },
+      "supporting_metrics": {
+        "campaign_roas": 0.213,
+        "portfolio_roas": 5.289,
+        "spend_recent": 1113.19
+      },
+      "assumptions": [
+        "Campaign objective unchanged across windows."
+      ],
+      "evaluation": {
+        "hypothesis_id": "H3",
+        "tests": [
+          {
+            "metric": "roas_gap_to_portfolio",
+            "value": 5.076
+          },
+          {
+            "metric": "campaign_spend_recent",
+            "value": 1113.19
+          }
+        ],
+        "confidence": 0.95,
+        "verdict": "supported",
+        "notes": "Campaign scaling despite lagging ROAS."
+      }
+    }
+  ]
+}

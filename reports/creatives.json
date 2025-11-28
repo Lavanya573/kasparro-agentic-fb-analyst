@@ -1,0 +1,126 @@
+{
+  "generated_at": "2025-11-28T08:47:38.943732Z",
+  "threshold": 0.008,
+  "campaigns": [
+    {
+      "campaign": "Women-Studio Spo-ts",
+      "reason": "CTR at 0.00% is below the 0.8% threshold.",
+      "ideas": [
+        {
+          "angle": "urgency_offer",
+          "headline": "Last Chance for Briefs Comfort",
+          "primary_text": "Lookalike shoppers get an extra fit upgrade when you choose our Video set inspired by 'Invisible under tees \u2014 seamless women sports bras.'.",
+          "cta": "Claim Your Fit"
+        },
+        {
+          "angle": "social_proof",
+          "headline": "Men Fans Love the Fit",
+          "primary_text": "Join thousands rating us 5-stars for breathable support. Highlight real reviews next to the Video creative.",
+          "cta": "See Reviews"
+        },
+        {
+          "angle": "education_hook",
+          "headline": "Why Athletic Fabric Matters",
+          "primary_text": "Lead with a quick explainer on how the fabric tech solves daily discomfort, then show the hero product referenced in 'Invisible under tees \u2014 seamless women sports bras.'.",
+          "cta": "Learn More"
+        }
+      ]
+    },
+    {
+      "campaign": "WOMEN Semless Everyday",
+      "reason": "CTR at 0.00% is below the 0.8% threshold.",
+      "ideas": [
+        {
+          "angle": "urgency_offer",
+          "headline": "Last Chance for Breathable Comfort",
+          "primary_text": "Lookalike shoppers get an extra fit upgrade when you choose our Carousel set inspired by 'Wire\u2011free ease, cloud\u2011soft cups \u2014 women sports bras that fits right.'.",
+          "cta": "Claim Your Fit"
+        },
+        {
+          "angle": "social_proof",
+          "headline": "Breathable Fans Love the Fit",
+          "primary_text": "Join thousands rating us 5-stars for breathable support. Highlight real reviews next to the Carousel creative.",
+          "cta": "See Reviews"
+        },
+        {
+          "angle": "education_hook",
+          "headline": "Why Boxers Fabric Matters",
+          "primary_text": "Lead with a quick explainer on how the fabric tech solves daily discomfort, then show the hero product referenced in 'Wire\u2011free ease, cloud\u2011soft cups \u2014 women sports bras that fits right.'.",
+          "cta": "Learn More"
+        }
+      ]
+    },
+    {
+      "campaign": "WOMEN_Cot-on_Classics",
+      "reason": "CTR at 0.00% is below the 0.8% threshold.",
+      "ideas": [
+        {
+          "angle": "urgency_offer",
+          "headline": "Last Chance for Briefs Comfort",
+          "primary_text": "Broad shoppers get an extra fit upgrade when you choose our Video set inspired by '3\u2011pack deal ends tonight \u2014 upgrade your women drawer with boyshorts.'.",
+          "cta": "Claim Your Fit"
+        },
+        {
+          "angle": "social_proof",
+          "headline": "Briefs Fans Love the Fit",
+          "primary_text": "Join thousands rating us 5-stars for breathable support. Highlight real reviews next to the Video creative.",
+          "cta": "See Reviews"
+        },
+        {
+          "angle": "education_hook",
+          "headline": "Why Moves Fabric Matters",
+          "primary_text": "Lead with a quick explainer on how the fabric tech solves daily discomfort, then show the hero product referenced in '3\u2011pack deal ends tonight \u2014 upgrade your women drawer with boyshorts.'.",
+          "cta": "Learn More"
+        }
+      ]
+    },
+    {
+      "campaign": "Women Seamless Eve yday",
+      "reason": "CTR at 0.00% is below the 0.8% threshold.",
+      "ideas": [
+        {
+          "angle": "urgency_offer",
+          "headline": "Last Chance for Men Comfort",
+          "primary_text": "Lookalike shoppers get an extra fit upgrade when you choose our Carousel set inspired by 'Push comfort, not wires \u2014 everyday women sports bras.'.",
+          "cta": "Claim Your Fit"
+        },
+        {
+          "angle": "social_proof",
+          "headline": "Men Fans Love the Fit",
+          "primary_text": "Join thousands rating us 5-stars for breathable support. Highlight real reviews next to the Carousel creative.",
+          "cta": "See Reviews"
+        },
+        {
+          "angle": "education_hook",
+          "headline": "Why Briefs Fabric Matters",
+          "primary_text": "Lead with a quick explainer on how the fabric tech solves daily discomfort, then show the hero product referenced in 'Push comfort, not wires \u2014 everyday women sports bras.'.",
+          "cta": "Learn More"
+        }
+      ]
+    },
+    {
+      "campaign": "Men Pr-mium Modal",
+      "reason": "CTR at 0.00% is below the 0.8% threshold.",
+      "ideas": [
+        {
+          "angle": "urgency_offer",
+          "headline": "Last Chance for Breathable Comfort",
+          "primary_text": "Retargeting shoppers get an extra fit upgrade when you choose our Carousel set inspired by 'No ride\u2011up guarantee \u2014 best\u2011selling men boxers back in stock.'.",
+          "cta": "Claim Your Fit"
+        },
+        {
+          "angle": "social_proof",
+          "headline": "Breathable Fans Love the Fit",
+          "primary_text": "Join thousands rating us 5-stars for breathable support. Highlight real reviews next to the Carousel creative.",
+          "cta": "See Reviews"
+        },
+        {
+          "angle": "education_hook",
+          "headline": "Why Men Fabric Matters",
+          "primary_text": "Lead with a quick explainer on how the fabric tech solves daily discomfort, then show the hero product referenced in 'No ride\u2011up guarantee \u2014 best\u2011selling men boxers back in stock.'.",
+          "cta": "Learn More"
+        }
+      ]
+    }
+  ]
+}

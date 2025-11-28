@@ -1,0 +1,25 @@
+seed: 42
+data_mode: sample
+
+paths:
+  data_sample: data/synthetic_fb_ads_undergarments.csv
+  data_full: data/synthetic_fb_ads_undergarments.csv
+  insights: reports/insights.json
+  creatives: reports/creatives.json
+  report: reports/report.md
+  logs_dir: logs
+
+analysis:
+  roas_window_days: 7
+  min_spend_focus: 1000
+  low_ctr_threshold: 0.008  # 0.8%
+  fatigue_ctr_drop: 0.15    # 15% drop indicates fatigue
+  creative_underperf_delta: 0.1
+  min_confidence: 0.35
+
+output:
+  max_creative_ideas_per_campaign: 3
+  suggestion_styles:
+    - urgency_offer
+    - social_proof
+    - education_hook

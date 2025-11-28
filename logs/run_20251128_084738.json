@@ -1,0 +1,118 @@
+[
+  {
+    "timestamp": "2025-11-28T08:47:38.776806Z",
+    "type": "planner.plan",
+    "payload": {
+      "intent": "Analyze ROAS drop",
+      "tasks": [
+        {
+          "id": "task_data_load",
+          "owner": "Data",
+          "objective": "Load dataset, validate schema, highlight ROAS/CTR trends",
+          "inputs": [
+            "config.paths.data_sample"
+          ],
+          "expected_output": "JSON summary with trend_highlights, low_ctr_entities"
+        },
+        {
+          "id": "task_insights",
+          "owner": "Insight",
+          "objective": "Generate hypotheses explaining ROAS fluctuation",
+          "inputs": [
+            "task_data_load"
+          ],
+          "expected_output": "List of hypotheses with metrics"
+        },
+        {
+          "id": "task_evaluate",
+          "owner": "Evaluator",
+          "objective": "Quantitatively score each hypothesis and assign confidence",
+          "inputs": [
+            "task_insights",
+            "task_data_load"
+          ],
+          "expected_output": "Evaluation array with verdict + confidence"
+        },
+        {
+          "id": "task_creatives",
+          "owner": "Creative",
+          "objective": "Propose new creative directions for low CTR campaigns",
+          "inputs": [
+            "task_data_load"
+          ],
+          "expected_output": "Campaign-level creative ideas covering multiple angles"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2025-11-28T08:47:38.941135Z",
+    "type": "data.summary",
+    "payload": {
+      "overall_stats": {
+        "spend": 2105579.9,
+        "revenue": 12265700.72,
+        "impressions": 1190236513.0,
+        "clicks": 15071264.0,
+        "purchases": 341144.0,
+        "ctr": 0.012662411071571622,
+        "roas": 5.82533140632659,
+        "cpa": 6.172114708158431
+      },
+      "trend_highlights": [
+        "ROAS decreased by 0.58 in the last window.",
+        "CTR declined by 0.0 bps in recent days."
+      ],
+      "window_comparison": {
+        "recent": {
+          "spend": 164027.12,
+          "revenue": 867564.63,
+          "impressions": 90381864.0,
+          "clicks": 1129776.0,
+          "purchases": 24659.0,
+          "ctr": 0.012500029873249793,
+          "roas": 5.289153586309386,
+          "cpa": 6.651815564297011
+        },
+        "prior": {
+          "spend": 1941552.78,
+          "revenue": 11398136.09,
+          "impressions": 1099854649.0,
+          "clicks": 13941488.0,
+          "purchases": 316485.0,
+          "ctr": 0.01267575493968749,
+          "roas": 5.870629017873004,
+          "cpa": 6.1347387079956395
+        },
+        "delta": {
+          "roas": -0.5814754315636179,
+          "ctr": -0.0001757250664376972
+        }
+      }
+    }
+  },
+  {
+    "timestamp": "2025-11-28T08:47:38.941325Z",
+    "type": "insight.hypotheses",
+    "payload": {
+      "count": 2
+    }
+  },
+  {
+    "timestamp": "2025-11-28T08:47:38.941398Z",
+    "type": "evaluator.results",
+    "payload": {
+      "verdicts": [
+        "supported",
+        "supported"
+      ]
+    }
+  },
+  {
+    "timestamp": "2025-11-28T08:47:38.943719Z",
+    "type": "creative.recommendations",
+    "payload": {
+      "campaigns": 5
+    }
+  }
+]
